@@ -27,3 +27,5 @@ resource "aws_eip" "lb" {
   instance = aws_instance.example.id
   domain   = "vpc"
 }
+
+
